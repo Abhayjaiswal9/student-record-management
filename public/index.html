@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Vault</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Student Vault</h1>
+            <p>Administer student records with ease & style.</p>
+        </header>
+
+        <main>
+            <section class="glass-panel form-section">
+                <h2><span class="icon">✨</span> Add New Student</h2>
+                <form id="addStudentForm">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="e.g. Alex Morgan" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="e.g. alex@example.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="course">Course</label>
+                        <input type="text" id="course" placeholder="e.g. Data Science" required>
+                    </div>
+                    <button type="submit" class="btn-primary">Add Record</button>
+                </form>
+            </section>
+
+            <section class="glass-panel list-section">
+                <h2><span class="icon">📚</span> Student Records</h2>
+                <div class="table-container">
+                    <table id="studentsTable">
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Course</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="studentsList">
+                            <!-- Rows will be injected here -->
+                        </tbody>
+                    </table>
+                    <div id="emptyState" class="empty-state hidden">
+                        <p>No records found. Add a student to get started!</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div id="toast" class="toast hidden">Action Successful!</div>
+
+    <script src="app.js"></script>
+</body>
+</html>
